@@ -1,1 +1,1 @@
-PTY ltd
+One of the primary goal of railway is to transfer passengers from one point to another. There are lot activities that are involved to ensure that this goal is achieved effectively. However, Tamborail is experiencing challenges due to the lack of technology usage within their organisation.  The main problem is the train scheduling which is currently done by hand. If they ignore this problem resource will need to increase to handle cascading problems, and the train delays that results to poor service and lost of revenue.    
