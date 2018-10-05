@@ -1,6 +1,0 @@
-
-With Reference to the the project background, it is evident that the operations at TamboRailway have been stagnant for years. No developments had been made over the years, they only use their computers for time schedules for the train as it was planned initially. However, it has come to the surface that the train times that have been scheduled do not go as planned all the time. Therefore this causes a lot of frustrations from the commuters as the Railway Staff are unable to answer as to why these delays are happening most of the time. 
-
-This project is to propose a solution a web application that will ensure that the staff members receive the train schedule in real time including unexpected delays or cancellations on all the routes they travel in. The Web application will be able to track where a train is at any given time.  
-
-The benefits of this solution is that it will ensure that TamboRailway staff are able receive information about trains, to track them and  to consantly update the commuters with information that is correct and efficient at all times. The train schedule will therefore provide all the relevant information as it occurs. 
