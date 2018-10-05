@@ -1,1 +1,5 @@
-Shedular intro
+The purpose of this document is to provide the executive members with the relevant information which will clearly explain the details about the project with emphasis on what is required as well as how the project will be executed. The information that is included in this document is the Project Background, Problem Statement, Problem Solution and Requirements Documents to mention a few. 
+
+Project Background 
+
+TamboRailway provides train services to the public, however there have been some issues experienced by both the commuters and the staff regarding the ever changing schedules of trains and there being no one to relay correct information as to what is causing the delays or cancellations.  This is due to the fact that the staff were doing majority of their work on paper and did not have access to computers with software that will enable them to generate information from a web application in real time. 
