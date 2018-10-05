@@ -10,7 +10,7 @@ Administrator
 
 ***
 Scheduling System
-
+[use case](https://github.com/Zizipho93/Tamborailway-Project/blob/master/Diagrams/Use%20Case.pdf)
 
 # Employee:
 Login into the system (Has an existing account with the system)
