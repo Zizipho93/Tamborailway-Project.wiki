@@ -7,3 +7,5 @@
 ![Rescheduling](https://github.com/Zizipho93/Tamborailway-Project/blob/master/Images/4_Prototype_Rescheduling.PNG)
 
 ![Cancellation](https://github.com/Zizipho93/Tamborailway-Project/blob/master/Images/5_Prototype_Cancellation%20screen.PNG)
+
+![Track trains](https://github.com/Zizipho93/Tamborailway-Project/blob/master/Images/6_Prototype_Track%20screen.PNG)
