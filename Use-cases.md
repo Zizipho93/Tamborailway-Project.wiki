@@ -11,7 +11,6 @@ Administrator
 ***
 Scheduling System
 
-![pdf](https://github.com/Zizipho93/Tamborailway-Project/blob/master/Diagrams/Process%20flow.pdf)
 
 # Employee:
 Login into the system (Has an existing account with the system)
