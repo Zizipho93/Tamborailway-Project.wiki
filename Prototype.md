@@ -1,3 +1,5 @@
 ![Home screen](https://github.com/Zizipho93/Tamborailway-Project/blob/master/Images/1_Prototype_Home%20Screen_.PNG)
 
 ![Landing screen](https://github.com/Zizipho93/Tamborailway-Project/blob/master/Images/2_Prototype_Landing%20%20screen.PNG)
+
+![Train Scheduling](https://github.com/Zizipho93/Tamborailway-Project/blob/master/Images/3_Prototype_Scheduling%20screen.PNG)
